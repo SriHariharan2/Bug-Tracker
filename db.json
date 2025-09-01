@@ -1,0 +1,72 @@
+{
+  "bugs": [
+    {
+      "title": "heyyyyyyyyyyyyyy brooooooo",
+      "desc": "12345ooooooooooooooooo",
+      "priority": "Low",
+      "fixed": false,
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "title": "quis ut nam facilis et officia qui",
+      "desc": "description example",
+      "priority": "High",
+      "fixed": false
+    },
+    {
+      "id": "3",
+      "title": "quis ut nam facilis et officia qui",
+      "desc": "description example",
+      "priority": "Low",
+      "fixed": false
+    },
+    {
+      "id": "4",
+      "title": "quis ut nam facilis et officia qui",
+      "desc": "description example",
+      "priority": "High",
+      "fixed": false
+    },
+    {
+      "id": "a7c7",
+      "title": "LIFE is full of surprise and  miracles",
+      "desc": "Your Time will make it for youuu !",
+      "priority": "High",
+      "fixed": false
+    },
+    {
+      "title": "mmmmmmmmmmmmmmmm",
+      "desc": "hhhhhhhhhhhh",
+      "priority": "High",
+      "fixed": false,
+      "id": "906b"
+    },
+    {
+      "title": "Life is goooooooooooooood",
+      "desc": "ssssssrrrrrrrrrriiiiiiiiiiiiii",
+      "priority": "High",
+      "fixed": false,
+      "id": "d9d2"
+    },
+    {
+      "title": "heyy Sriiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii",
+      "desc": "you are very special to have these",
+      "priority": "High",
+      "fixed": false,
+      "id": "b1bf"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "username": "sri",
+      "password": "12345"
+    },
+    {
+      "id": 2,
+      "username": "hari",
+      "password": "password"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+*{
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+
+header{
+  background-color: green;
+  color: white;
+  padding: 10px;
+}
+
+button{  
+   background-color: blue;
+    color: white;
+    padding :10px 40px;
+    border: none;
+    border-radius: 10px;
+ }
+
+button:disabled
+  {
+     background-color: grey;
+      color: white;
+      padding :10px 40px;
+      border: none;
+      border-radius: 10px
+  }
+
+
+
+
